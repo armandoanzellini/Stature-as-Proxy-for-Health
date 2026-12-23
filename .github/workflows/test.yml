@@ -10,7 +10,7 @@ jobs:
         with:
           python-version: "3.14"
           cache: pip
-      - run: pip install -e . pytest
+      - run: pip install -e . pytest 
       - run: pytest -v
         env:
           MPLBACKEND: Agg   # no display on CI, so plt.show() won't hang
